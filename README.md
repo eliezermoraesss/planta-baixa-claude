@@ -1,8 +1,8 @@
-# 🏠 Casa K10 3D — versão Claude
+# 🏠 Planta da Casa 3D — versão Claude
 
-Passeio virtual 3D da planta da **Casa K10**: casa térrea de **66 m²** em terreno de **10 m × 20 m** (projeto K10 Construtora). Esta é a versão gerada no **Claude** — leve, direta e de abertura rápida, em um único arquivo HTML.
+Passeio virtual 3D da planta da casa: casa térrea de **66 m²** em terreno de **10 m × 20 m** (planta da construtora). Esta é a versão gerada no **Claude** — leve, direta e de abertura rápida, em um único arquivo HTML.
 
-🌐 **Site publicado:** https://casa-k10-3d-claude.vercel.app
+🌐 **Site publicado:** https://casa-planta-3d-claude.vercel.app
 
 ## A planta
 
@@ -39,5 +39,5 @@ python3 -m http.server 8000
 
 ## Outras versões do mesmo projeto
 
-- **Versão Gemini** (completa: dia/noite, teleporte, D-pad): https://casa-k10-3d-gemini.vercel.app
-- **Versão Muse** (juntando o melhor das duas): https://casa-k10-3d-muse.vercel.app
+- **Versão Gemini** (completa: dia/noite, teleporte, D-pad): https://casa-planta-3d-gemini.vercel.app
+- **Versão Muse** (juntando o melhor das duas): https://casa-planta-3d-muse.vercel.app
